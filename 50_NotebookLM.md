@@ -1,3 +1,5 @@
+- slide : [Google NotebookLM 활용 가이드](https://gamma.app/docs/Google-NotebookLM--vtqh71skoa9y510)
+
 ## 개요
 Google Notebook LM은 Gemini 기반 AI 서비스로, **사용자 업로드 소스 기반**으로 정보 분석 및 콘텐츠 생성에 특화.
 
