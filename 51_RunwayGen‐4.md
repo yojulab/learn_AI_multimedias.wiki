@@ -1,4 +1,4 @@
-- slide : [](), [from NotebookLM](https://notebooklm.google.com/notebook/24ddec02-0a03-4d5c-b513-cff1872940c0)
+- slide : [Runway Gen-4 활용법](https://www.genspark.ai/agents?id=69a9d9db-9c80-4cb9-8257-d75d772e5d6a), [from NotebookLM](https://notebooklm.google.com/notebook/24ddec02-0a03-4d5c-b513-cff1872940c0)
 
 ## 1. Runway 개요
 
