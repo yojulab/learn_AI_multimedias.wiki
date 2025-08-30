@@ -1,4 +1,4 @@
-- slide : [](), [refer](https://notebooklm.google.com/notebook/74edfacb-7474-4a4d-b632-0b8f4b6b3be4)
+- slide : [AI 영상 제작 시장의 최신 동향과 주요 도구 분석](https://prdidkud.gensparkspace.com/), [refer](https://notebooklm.google.com/notebook/74edfacb-7474-4a4d-b632-0b8f4b6b3be4)
 # AI 플레이어스: 생성형 AI 영상 제작 워크플로우
 > **핵심 메시지**: AI는 영상 제작의 패러다임을 바꾸고 있으며, 전통적인 촬영 과정을 이미지 생성과 영상화로 대체하여 더 유연하고 접근 가능한 제작 환경을 만들어가고 있다.
 
