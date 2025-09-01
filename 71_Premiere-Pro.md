@@ -1,4 +1,4 @@
-- slide : [영상 편집 프로그램 브리핑](https://vsxxonqj.gensparkspace.com/), [refer](https://notebooklm.google.com/notebook/f1463e6d-7028-477c-b738-c6be2af93cb2)
+- slide : [영상 편집 프로그램 브리핑](https://vsxxonqj.gensparkspace.com/), [refer-notebooklm](https://notebooklm.google.com/notebook/f1463e6d-7028-477c-b738-c6be2af93cb2)
 
 ### 설치 및 구독
 - **가격**: 월 38,000원
