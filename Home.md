@@ -7,13 +7,13 @@ graph TD
     subgraph "프리 프로덕션 (Pre)"
         A["기획/시나리오<br/>(챗GPT)"]
         B["콘티<br/>(챗GPT)"]
-        C["스토리보드<br/>(Genspark)"]
+        C["스토리보드<br/>(Genspark/Storyboard)"]
     end
 
     subgraph "프로덕션 (Production)"
-        D["Key Image 생성<br/>(챗GPT/미드저니)"]
-        E["이미지 편집<br/>(포토샵)"]
-        F["Img to Video<br/>(런웨이/클링)"]
+        D["Key Image 생성<br/>(챗GPT/미드저니/Whick)"]
+        E["이미지 편집<br/>(포토샵/Whick)"]
+        F["Img to Video<br/>(런웨이/클링/flow)"]
     end
 
     subgraph "포스트 프로덕션 (Post)"
