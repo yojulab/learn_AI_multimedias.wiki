@@ -1,7 +1,5 @@
 - slide : [구글 Veo 3를 활용한 AI 영상 제작](https://rarfbrmt.gensparkspace.com/)([more](https://khkfnslp.gensparkspace.com/)) , [refer](https://notebooklm.google.com/notebook/a3ab1a29-5abf-4546-bed2-aace431d7a7d)
 
-# Google Veo 3 완전 가이드
-
 ## 🎯 Veo 3란?
 
 Google DeepMind에서 개발한 차세대 AI 영상 생성 서비스로, 텍스트나 이미지를 기반으로 고품질 영상을 생성할 수 있는 도구입니다.
