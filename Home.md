@@ -112,13 +112,13 @@ graph TD
 ### 전통적 영상 제작 vs AI 영상 제작
 
 ```mermaid
-graph LR
-    subgraph "전통적 워크플로우"
+graph TD
+    subgraph left["전통적 워크플로우"]
         A1[기획] --> B1[촬영]
         B1 --> C1[후반작업]
     end
     
-    subgraph "AI 워크플로우"
+    subgraph right["AI 워크플로우"]
         A2[기획] --> B2[이미지 생성]
         B2 --> C2[영상화]
         C2 --> D2[편집]
@@ -150,7 +150,7 @@ graph LR
 ## 🎬 핵심 제작 프로세스
 
 ```mermaid
-flowchart TD
+flowchart LR
     A[스토리 기획] --> B[이미지 생성]
     B --> C{이미지 = 스토리보드}
     C --> D[첫 프레임 설정]
