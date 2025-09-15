@@ -5,19 +5,20 @@
 ```mermaid
 graph TD
     subgraph "프리 프로덕션 (Pre)"
-        A["기획/시나리오<br/>(챗GPT)"]
+        A["기획/시나리오<br/>(챗GPT/NotebookLM)"]
         B["콘티<br/>(챗GPT)"]
-        C["스토리보드<br/>(Genspark/Storyboard)"]
+        C["스토리보드<br/>(Claude/Genspark)"]
     end
 
     subgraph "프로덕션 (Production)"
-        D["Key Image 생성<br/>(챗GPT/미드저니/Whick)"]
+        D["Key Image 생성<br/>(Gemini/Whick/미드저니)"]
         E["이미지 편집<br/>(포토샵/Whick)"]
-        F["Img to Video<br/>(런웨이/클링/flow)"]
+        F["Img to Video<br/>(flow/런웨이/클링)"]
+        J["Sound with SRT<br/>(AI Studio)"]
     end
 
     subgraph "포스트 프로덕션 (Post)"
-        G["편집<br/>(캡컷/프리미어)"]
+        G["편집<br/>(프리미어/캡컷)"]
         H["합성/모션<br/>(애프터이펙트)"]
         I["사운드<br/>(Suno/elevenlabs)"]
     end
@@ -28,6 +29,7 @@ graph TD
     C --> D
     D --> E
     D --> F
+    J --> G
     F --> G
     F --> H
     F --> I
